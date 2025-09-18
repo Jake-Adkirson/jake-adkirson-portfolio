@@ -1,0 +1,77 @@
+html, body{
+    background-color: rgb(133, 133, 133);
+    margin: 0;
+}
+body{
+    background-image: url("https://thumbs.dreamstime.com/b/binary-code-abstract-technology-background-big-data-coding-hacker-concept-computer-technologies-flowing-number-one-zero-134686376.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+header, footer{
+    background-color: rgb(23, 10, 148);
+}
+header{
+    border-bottom: 5px solid black;
+}
+h1{
+    font-family: "Ranchers", sans-serif;
+}
+h2, p, .Data{
+    font-family: "Roboto", sans-serif;
+}
+footer{
+    border-top: 5px solid black;
+}
+a:link{
+    color: black;
+}
+a:visited{
+    color:blue;
+}
+a:hover{
+    color: blueviolet;
+}
+ul{
+    text-align: center;
+    display: inline-block;
+    text-align: left;
+}
+.App{
+    text-align: center;
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr);
+}
+.Data{
+    margin-left: auto;
+    margin-right: auto;
+}
+.NavBar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 1em;
+    font-family: "Roboto", sans-serif;
+}
+.Home, .ResumeAchievement, .Project{
+    background-color: gray;
+    padding: 1em;
+    margin: auto;
+    width: auto;
+    height: fit-content;
+    border: 2px solid black;
+}
+.FooterNav{
+    background-color: rgb(23, 10, 148);
+    color: white;
+    padding: 20px;
+}
+.FooterContent{
+    background-color: gray;
+    padding: 10px;
+    border-radius: 8px;
+}
